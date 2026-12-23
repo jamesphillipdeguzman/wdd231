@@ -986,8 +986,8 @@
         "Visual Arts",
         "Aesthetic Analysis"
       ],
-      "completed": false,
-      "status": "In Progress",
+      "completed": true,
+      "status": "Complete",
       "courselink": null
     },
     {
@@ -1007,8 +1007,8 @@
         "Biological Sciences",
         "Ecology"
       ],
-      "completed": false,
-      "status": "In Progress",
+      "completed": true,
+      "status": "Complete",
       "courselink": null
     },
     {
@@ -1028,8 +1028,8 @@
         "Conflict Resolution",
         "Peacebuilding"
       ],
-      "completed": false,
-      "status": "In Progress",
+      "completed": true,
+      "status": "Complete",
       "courselink": null
     }
   ]
